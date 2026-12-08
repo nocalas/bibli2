@@ -1961,5 +1961,37 @@
     "confident": false,
     "fetchedAt": "2026-11-08",
     "coverFile": "dragon-blood.jpg"
+  },
+  "bright lights big city|patrick o'brian": {
+    "source": "openlibrary",
+    "canonicalTitle": "American Film",
+    "canonicalAuthor": "American Film Institute",
+    "firstPublishYear": 1975,
+    "pages": 80,
+    "link": "https://openlibrary.org/works/OL17597290W",
+    "coverUrl": "https://covers.openlibrary.org/b/id/7884139-L.jpg",
+    "originalLanguages": [
+      "eng"
+    ],
+    "titleSim": 0.061,
+    "authorSim": 0.167,
+    "confident": false,
+    "fetchedAt": "2026-12-08",
+    "coverFile": "bright-lights-big-city.jpg"
+  },
+  "arendal|karl ove knausgaard": {
+    "source": "openlibrary",
+    "canonicalTitle": "Arendal",
+    "canonicalAuthor": "Karl Ove Knausgård",
+    "firstPublishYear": 2025,
+    "pages": null,
+    "link": "https://openlibrary.org/works/OL46229930W",
+    "coverUrl": "https://covers.openlibrary.org/b/id/15275036-L.jpg",
+    "originalLanguages": null,
+    "titleSim": 1,
+    "authorSim": 0.971,
+    "confident": true,
+    "fetchedAt": "2026-12-08",
+    "coverFile": "arendal.jpg"
   }
 }
