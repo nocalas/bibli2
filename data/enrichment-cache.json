@@ -1993,5 +1993,23 @@
     "confident": true,
     "fetchedAt": "2026-12-08",
     "coverFile": "arendal.jpg"
+  },
+  "master and commander|patrick o'brian": {
+    "source": "openlibrary",
+    "canonicalTitle": "Master and Commander",
+    "canonicalAuthor": "Patrick O'Brian",
+    "firstPublishYear": 1969,
+    "pages": 412,
+    "link": "https://openlibrary.org/works/OL8702048W",
+    "coverUrl": "https://covers.openlibrary.org/b/id/13255048-L.jpg",
+    "originalLanguages": [
+      "pol",
+      "eng"
+    ],
+    "titleSim": 1,
+    "authorSim": 1,
+    "confident": true,
+    "fetchedAt": "2026-12-09",
+    "coverFile": "master-and-commander.jpg"
   }
 }
